@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .demo{
+            background-color:rgb(231, 9, 9);
+            padding: 30px;
+            color: rgb(243, 243, 248);
+            text-align: center;
+            border-radius: 20px;
+        }
+        .head{
+            background-color: rgb(17, 191, 231);
+            color: black;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="heading" class="demo">Mahalingpur</h1>
+    <button onclick="contain()" class="head">Submit</button>
+    <script>
+        function contain(){
+        let result=document.getElementById("heading")
+        if (result.classList.contains("demo")){
+            alert("Already Color applied")
+        
+        }
+        else{
+            alert("No Color")
+        }
+        
+    }
+    </script>
+</body>
+</html>
